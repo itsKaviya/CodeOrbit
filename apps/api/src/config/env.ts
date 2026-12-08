@@ -29,9 +29,9 @@ export function loadEnv(): Env {
   return {
     nodeEnv,
     port: Number(process.env.API_PORT ?? 4000),
-    mongodbUri: process.env.MONGODB_URI ?? "mongodb://localhost:27017/codeorbit",
-    jwtAccessSecret: process.env.JWT_ACCESS_SECRET ?? "development-only-access-secret",
-    jwtRefreshSecret: process.env.JWT_REFRESH_SECRET ?? "development-only-refresh-secret",
+    mongodbUri: process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/codeorbit",
+    jwtAccessSecret: process.env.JWT_ACCESS_SECRET ?? "dev-insecure-access-secret",
+    jwtRefreshSecret: process.env.JWT_REFRESH_SECRET ?? "dev-insecure-refresh-secret",
     jwtAccessExpiresIn: process.env.JWT_ACCESS_EXPIRES_IN ?? "15m",
     jwtRefreshExpiresInDays: Number(process.env.JWT_REFRESH_EXPIRES_IN_DAYS ?? 7),
     storageRoot: process.env.CODEORBIT_STORAGE_ROOT ?? "./storage",
